@@ -1,0 +1,18 @@
+    body{
+        color: black;
+        background: white;
+        margin: 0px;
+        font-family: "Nunito", sans-serif;
+        margin-right: 50px;
+    }
+
+    header{
+        border-bottom: rgb(175, 175, 27);
+        padding: 20px;
+        font-size: 35px;
+        color:white;
+    }
+
+    .chamada{
+        background: ;
+    }
